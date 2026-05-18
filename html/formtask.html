@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Forms in HTML</title>
+    </head>
+    <body>
+        <form>
+        <table>
+            <tr>
+            <td>FIRST NAME</td>
+            <td><input type="text" name="firstname" maxlength="30">(max 30 characters a-z and A-Z)</td>
+            </tr>
+            <tr>
+                <td>LAST NAME</td>
+                <td><input type="text" name="lastname" maxlength="30">(max 30 characters a-z and A-Z)</td>
+                </tr>
+                <tr>
+                <td>DATE OF BIRTH</td>
+                <td><input type="date" name="dob"></td>
+                </tr>
+                <tr>
+                <td>EMAIL ID</td>
+                <td><input type="email" name="email"></td>
+                </tr>
+                <tr>
+                <td>MOBILE NUMBER</td>
+                <td><input type="number" name="mobile" maxlength="10">(10digit number)</td>
+                </tr>
+                <tr>
+                 <td>GENDER</td>  
+               <td><input type="radio" name="gender" value="male"> Male
+               <input type="radio" name="gender" value="female"> Female</td>
+               </tr>
+               <tr>
+                <td>ADDRESS</td>
+                <td><textarea name="address" rows="4" cols="20"></textarea></td>
+                </tr>
+                <tr>
+                <td>CITY</td>
+                <td><input type="text" name="city">(max 30 charcters a-z and A-Z)</td>
+                </tr>
+                <tr>
+                <td>PIN CODE</td>
+                <td><input type="number" name="pincode">(6 digit number)</td>
+                </tr>
+                <tr>
+                <td>STATE</td>
+                <td><input type="text" name="state">(max 30 characters a-z and A-Z)</td>
+                </tr>
+                <tr>
+                <td>COUNTRY</td>
+                <td><input type="text" name="country" value="India"></td>
+                </tr>
+                <tr>
+               <td>HOBBIES</td>
+    <td>
+        Drawing<input type="checkbox">
+        Singing<input type="checkbox">
+        Dancing<input type="checkbox">
+        Sketching<input type="checkbox"> 
+        <br><br>
+            Others<input type="checkbox">
+        <input type="text">
+    </td> 
+   </tr>
+<tr>
+    <td>QUALIFICATION</td>
+    <td>
+        <table>
+            <tr>
+                <th>Sl.No.</th>
+                <th>Examination</th>
+                <th>Board</th>
+                <th>Percentage</th>
+                <th>Year of Passing</th>
+            </tr>
+            <tr>
+                <td>1</td>
+                <td>Class X</td>
+                <td><input type="text"></td>
+                <td><input type="text"></td>
+                <td><input type="text"></td>
+            </tr>
+            <tr>
+                <td>2</td>
+                <td>Class XII</td>
+                <td><input type="text"></td>
+                <td><input type="text"></td>
+                <td><input type="text"></td>
+            </tr>
+            <tr>
+                <td>3</td>
+                <td>Graduation</td>
+                <td><input type="text"></td>
+                <td><input type="text"></td>
+                <td><input type="text"></td>
+            </tr>
+            <tr>
+                <td>4</td>
+                <td>Masters</td>
+                <td><input type="text"></td>
+                <td><input type="text"></td>
+                <td><input type="text"></td>
+            </tr>
+            <tr>
+                <td></td>
+                <td></td>
+                <td>(10 char max)</td>
+                <td>(upto 2 decimal)</td>
+                <td></td>
+            </tr>
+            </table>
+    </td>
+</tr>
+<tr>
+
+    <td>COURSES APPLIED FOR</td>
+    <td>
+        <label for="bca">BCA</label><input type="radio" id="bca">
+       <label for="bcom">B.Com</label> <input type="radio" id="bcom">
+        <label for="bsc">B.Sc</label><input type="radio" id="bsc">
+        <label for="ba">B.A</label><input type="radio" id="ba">
+    </td>
+</tr>
+<tr>
+    <td colspan="2">
+                <input type="button" value="submit">
+                <input type="reset" value="reset">
+    </td>
+    </tr>
+    </body>
+</html>
